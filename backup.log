@@ -3279,3 +3279,34 @@ Starting MongoDB backup: 2026-12-01-1200
 2026-12-01T12:00:02.802+0530	done dumping `parlour-db.deliveryboys` (3 documents)
 2026-12-01T12:00:02.802+0530	done dumping `parlour-db.otps` (0 documents)
 2026-12-01T12:00:02.803+0530	done dumping `parlour-db.coupons` (2 documents)
+[main acffeed] MongoDB Backup 2026-12-01-1200
+ 2 files changed, 31 insertions(+)
+ create mode 100644 backups/2026-12-01-1200/parlour-db.archive.gz
+To github.com:dontopenpleasebud-blip/slg-mongodb-backup.git
+   4954b32..acffeed  main -> main
+Backup completed: 2026-12-01-1200
+Starting MongoDB backup: 2026-12-01-2030
+2026-12-01T20:30:01.340+0530	writing `parlour-db.bills` to "archive `/root/mongodb-git-backup/backups/2026-12-01-2030/parlour-db.archive.gz`"
+2026-12-01T20:30:01.347+0530	writing `parlour-db.customers` to "archive `/root/mongodb-git-backup/backups/2026-12-01-2030/parlour-db.archive.gz`"
+2026-12-01T20:30:01.359+0530	writing `parlour-db.products` to "archive `/root/mongodb-git-backup/backups/2026-12-01-2030/parlour-db.archive.gz`"
+2026-12-01T20:30:01.364+0530	writing `parlour-db.customerrecords` to "archive `/root/mongodb-git-backup/backups/2026-12-01-2030/parlour-db.archive.gz`"
+2026-12-01T20:30:01.526+0530	done dumping `parlour-db.products` (225 documents)
+2026-12-01T20:30:01.526+0530	writing `parlour-db.notifications` to "archive `/root/mongodb-git-backup/backups/2026-12-01-2030/parlour-db.archive.gz`"
+2026-12-01T20:30:01.562+0530	done dumping `parlour-db.customerrecords` (216 documents)
+2026-12-01T20:30:01.562+0530	writing `parlour-db.counters` to "archive `/root/mongodb-git-backup/backups/2026-12-01-2030/parlour-db.archive.gz`"
+2026-12-01T20:30:01.595+0530	done dumping `parlour-db.customers` (329 documents)
+2026-12-01T20:30:01.595+0530	writing `parlour-db.orders` to "archive `/root/mongodb-git-backup/backups/2026-12-01-2030/parlour-db.archive.gz`"
+2026-12-01T20:30:01.665+0530	done dumping `parlour-db.counters` (34 documents)
+2026-12-01T20:30:01.665+0530	writing `parlour-db.users` to "archive `/root/mongodb-git-backup/backups/2026-12-01-2030/parlour-db.archive.gz`"
+2026-12-01T20:30:01.673+0530	done dumping `parlour-db.users` (9 documents)
+2026-12-01T20:30:01.673+0530	writing `parlour-db.deliveryboys` to "archive `/root/mongodb-git-backup/backups/2026-12-01-2030/parlour-db.archive.gz`"
+2026-12-01T20:30:01.685+0530	done dumping `parlour-db.notifications` (197 documents)
+2026-12-01T20:30:01.685+0530	writing `parlour-db.branches` to "archive `/root/mongodb-git-backup/backups/2026-12-01-2030/parlour-db.archive.gz`"
+2026-12-01T20:30:02.174+0530	done dumping `parlour-db.orders` (25 documents)
+2026-12-01T20:30:02.174+0530	writing `parlour-db.coupons` to "archive `/root/mongodb-git-backup/backups/2026-12-01-2030/parlour-db.archive.gz`"
+2026-12-01T20:30:02.175+0530	done dumping `parlour-db.bills` (18813 documents)
+2026-12-01T20:30:02.175+0530	writing `parlour-db.otps` to "archive `/root/mongodb-git-backup/backups/2026-12-01-2030/parlour-db.archive.gz`"
+2026-12-01T20:30:02.198+0530	done dumping `parlour-db.branches` (3 documents)
+2026-12-01T20:30:02.283+0530	done dumping `parlour-db.deliveryboys` (3 documents)
+2026-12-01T20:30:02.313+0530	done dumping `parlour-db.otps` (0 documents)
+2026-12-01T20:30:02.342+0530	done dumping `parlour-db.coupons` (2 documents)
